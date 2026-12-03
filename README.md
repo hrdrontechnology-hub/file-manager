@@ -1,2 +1,3 @@
-# file-manager
-File Manager App - React + Node.js
+# File Manager App
+
+Project bootstrapped.
