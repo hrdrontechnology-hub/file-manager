@@ -1,3 +1,3 @@
 # File Manager App
 
-File upload and listing added.
+Folder navigation added.
