@@ -1,3 +1,3 @@
 # File Manager App
 
-Folder navigation added.
+File preview and sharing added.
